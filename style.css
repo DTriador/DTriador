@@ -349,6 +349,7 @@ h3.subsection.subsection-gap { margin-top: 52px; }
     text-underline-offset: 4px;
 }
 .project-link:hover { color: var(--accent-color); }
+.project-body p.project-cite { font-size: 14.5px; color: var(--muted); }
 .project-links { display: flex; flex-wrap: wrap; gap: 8px 22px; }
 .project-featured { grid-column: 1 / -1; flex-direction: row; }
 .project-featured img { width: 40%; height: auto; flex-shrink: 0; object-fit: cover; object-position: center; border-bottom: 0; border-right: 1px solid var(--line); }
@@ -410,6 +411,9 @@ h3.subsection.subsection-gap { margin-top: 52px; }
     scroll-snap-type: x mandatory;
     scrollbar-width: thin;
 }
+
+/* Espacio entre los grupos de certificados */
+.certificados-wrapper + .subsection { margin-top: 28px; }
 
 .cert-card {
     flex: 0 0 240px;

@@ -215,12 +215,15 @@
                 <article class="card project project-featured">
                     <img src="proyectos/kokua.png" alt="Arquitectura de Kōkua, plataforma con IA generativa para docentes" loading="lazy">
                     <div class="project-body">
+                        <span class="badge" data-i18n="pk-badge">Publicado · CACIC 2026</span>
                         <h4 data-i18n="pk-title">Kōkua: asistente con IA generativa para docentes (Trabajo Final)</h4>
                         <p data-i18n="pk-desc">Plataforma web que reúne en un solo lugar la planificación de la cursada, la generación de materiales, el calendario y el seguimiento de alumnos. Un asistente con RAG responde a partir de los PDF del propio docente. Nació de un relevamiento en escuelas de Chilecito y Mendoza y está pensada para funcionar con servicios de nivel gratuito.</p>
+                        <p class="project-cite" data-i18n="pk-cite">Triador, D. A. y Robador Papich, S. (2026). Kokua: plataforma basada en Inteligencia Artificial Generativa para la producción automatizada de contenidos educativos y asistencia en flujos de trabajo pedagógicos. Libro de actas, XXXII Congreso Argentino de Ciencias de la Computación (CACIC), pp. 1522-1525. ISBN 978-987-8992-81-5.</p>
                         <div class="tags"><span class="tag">Python</span><span class="tag">FastAPI</span><span class="tag">React</span><span class="tag">Supabase</span><span class="tag">pgvector</span><span class="tag">Groq</span><span class="tag">Gemini</span></div>
                         <div class="project-links">
                             <a class="project-link" href="https://kokua-dt.vercel.app" target="_blank" rel="noopener noreferrer" data-i18n="link-demo">Ver demo</a>
                             <a class="project-link" href="https://github.com/DTriador/Kokua-showcase" target="_blank" rel="noopener noreferrer" data-i18n="link-case">Ver caso de estudio</a>
+                            <a class="project-link" href="https://sedici.unlp.edu.ar/handle/10915/203245" target="_blank" rel="noopener noreferrer" data-i18n="link-paper">Leer el paper (acceso abierto)</a>
                         </div>
                     </div>
                 </article>
@@ -355,10 +358,11 @@
         <!-- ===== CERTIFICADOS ===== -->
         <section id="certificados">
             <h2 data-i18n="title-certs">Certificados</h2>
+
+            <h3 class="subsection cert-group" data-i18n="cert-g-data">Datos y BI</h3>
             <div class="certificados-wrapper">
-                <button class="nav-btn prev-btn" type="button" id="certPrev" aria-label="Anterior"><i class="fas fa-chevron-left"></i></button>
-                <div class="certificados-container" id="certContainer">
-                    <!-- Datos y BI -->
+                <button class="nav-btn prev-btn" type="button" aria-label="Anterior"><i class="fas fa-chevron-left"></i></button>
+                <div class="certificados-container">
                     <button class="cert-card" type="button"><img src="certificados/powerbi.png" alt="Certificado de Power BI" loading="lazy"><span>Power BI</span></button>
                     <button class="cert-card" type="button"><img src="certificados/dataanalytics.png" alt="Certificado de Data Analytics" loading="lazy"><span>Data Analytics</span></button>
                     <button class="cert-card" type="button"><img src="certificados/datascience.png" alt="Certificado de Data Science" loading="lazy"><span>Data Science</span></button>
@@ -367,32 +371,69 @@
                     <button class="cert-card" type="button"><img src="certificados/estadistica.png" alt="Certificado de Estadística" loading="lazy"><span>Estadística</span></button>
                     <button class="cert-card" type="button"><img src="certificados/focus.png" alt="Certificado FinOps Certified FOCUS Analyst" loading="lazy"><span>FinOps Certified FOCUS Analyst</span></button>
                     <button class="cert-card" type="button"><img src="certificados/datosseguridadgobernanza.png" alt="Certificado de Datos, Seguridad y Gobernanza" loading="lazy"><span>Datos, Seguridad y Gobernanza</span></button>
-                    <!-- IA -->
+                </div>
+                <button class="nav-btn next-btn" type="button" aria-label="Siguiente"><i class="fas fa-chevron-right"></i></button>
+            </div>
+
+            <h3 class="subsection cert-group" data-i18n="cert-g-ai">IA y desarrollo ágil</h3>
+            <div class="certificados-wrapper">
+                <button class="nav-btn prev-btn" type="button" aria-label="Anterior"><i class="fas fa-chevron-left"></i></button>
+                <div class="certificados-container">
                     <button class="cert-card" type="button"><img src="certificados/iaaplicada.png" alt="Certificado de IA aplicada" loading="lazy"><span>IA aplicada</span></button>
                     <button class="cert-card" type="button"><img src="certificados/daxus-ia.png" alt="Certificado Inmersión IA en la Práctica" loading="lazy"><span>Inmersión IA en la Práctica</span></button>
                     <button class="cert-card" type="button"><img src="certificados/kiro.png" alt="Certificado de Agentes con Kiro" loading="lazy"><span>Agentes con Kiro</span></button>
                     <button class="cert-card" type="button"><img src="certificados/kiro-codigofacilito.png" alt="Certificado del bootcamp de Agentes con Kiro" loading="lazy"><span>Bootcamp Agentes con Kiro</span></button>
                     <button class="cert-card" type="button"><img src="certificados/agilconia.png" alt="Certificado de Ágil con IA" loading="lazy"><span>Ágil con IA</span></button>
                     <button class="cert-card" type="button"><img src="certificados/agil-itgrarte.png" alt="Certificado de Desarrollo Ágil con IA" loading="lazy"><span>Desarrollo Ágil con IA</span></button>
-                    <!-- Cloud, redes y seguridad -->
+                </div>
+                <button class="nav-btn next-btn" type="button" aria-label="Siguiente"><i class="fas fa-chevron-right"></i></button>
+            </div>
+
+            <h3 class="subsection cert-group" data-i18n="cert-g-sec">Cloud, redes, seguridad y blockchain</h3>
+            <div class="certificados-wrapper">
+                <button class="nav-btn prev-btn" type="button" aria-label="Anterior"><i class="fas fa-chevron-left"></i></button>
+                <div class="certificados-container">
                     <button class="cert-card" type="button"><img src="certificados/fundamentosyservicios.png" alt="Certificado de Fundamentos y Servicios" loading="lazy"><span>Fundamentos y Servicios</span></button>
                     <button class="cert-card" type="button"><img src="certificados/redesyprotocolo.png" alt="Certificado de Redes y Protocolos" loading="lazy"><span>Redes y Protocolos</span></button>
                     <button class="cert-card" type="button"><img src="certificados/seguridad-mujeres.png" alt="Certificado de Ciberseguridad para Mujeres" loading="lazy"><span>Ciberseguridad para Mujeres</span></button>
                     <button class="cert-card" type="button"><img src="certificados/introblockchain.png" alt="Certificado de Intro a Blockchain, Mujeres en Crypto" loading="lazy"><span>Intro a Blockchain</span></button>
-                    <!-- Gestión -->
+                </div>
+                <button class="nav-btn next-btn" type="button" aria-label="Siguiente"><i class="fas fa-chevron-right"></i></button>
+            </div>
+
+            <h3 class="subsection cert-group" data-i18n="cert-g-mgmt">Gestión y docencia</h3>
+            <div class="certificados-wrapper">
+                <button class="nav-btn prev-btn" type="button" aria-label="Anterior"><i class="fas fa-chevron-left"></i></button>
+                <div class="certificados-container">
                     <button class="cert-card" type="button"><img src="certificados/scrum-delivery.png" alt="Certificado de Scrum Master y Delivery Manager" loading="lazy"><span>Scrum Master y Delivery Manager</span></button>
                     <button class="cert-card" type="button"><img src="certificados/gestionproyectos.png" alt="Certificado de Gestión de Proyectos con MS Project" loading="lazy"><span>Gestión de Proyectos (MS Project)</span></button>
                     <button class="cert-card" type="button"><img src="certificados/certificado.png" alt="Certificado de Gestión del Tiempo" loading="lazy"><span>Gestión del Tiempo</span></button>
                     <button class="cert-card" type="button"><img src="certificados/ayudantecatedra.png" alt="Certificado de ayudante de cátedra, Argentina Programa 4.0" loading="lazy"><span>Ayudante de cátedra, Argentina Programa 4.0</span></button>
-                    <!-- Otros e idiomas -->
-                    <button class="cert-card" type="button"><img src="certificados/riojafutura.png" alt="Certificado Rioja Futura 2026" loading="lazy"><span>Rioja Futura 2026</span></button>
-                    <button class="cert-card" type="button"><img src="certificados/jornadas-noa.png" alt="Certificado de las Jornadas del NOA" loading="lazy"><span>Jornadas del NOA</span></button>
-                    <button class="cert-card" type="button"><img src="certificados/ingelearn.png" alt="Certificado de Ingelearn" loading="lazy"><span>Ingelearn</span></button>
+                </div>
+                <button class="nav-btn next-btn" type="button" aria-label="Siguiente"><i class="fas fa-chevron-right"></i></button>
+            </div>
+
+            <h3 class="subsection cert-group" data-i18n="cert-g-lang">Idiomas</h3>
+            <div class="certificados-wrapper">
+                <button class="nav-btn prev-btn" type="button" aria-label="Anterior"><i class="fas fa-chevron-left"></i></button>
+                <div class="certificados-container">
                     <button class="cert-card" type="button"><img src="certificados/inglesnivel3.png" alt="Certificado de Inglés Nivel 3" loading="lazy"><span>Inglés Nivel 3</span></button>
                     <button class="cert-card" type="button"><img src="certificados/inglesA2.png" alt="Certificado de Inglés A2" loading="lazy"><span>Inglés A2</span></button>
                     <button class="cert-card" type="button"><img src="certificados/italianoA2.png" alt="Certificado de Italiano A2" loading="lazy"><span>Italiano A2</span></button>
                 </div>
-                <button class="nav-btn next-btn" type="button" id="certNext" aria-label="Siguiente"><i class="fas fa-chevron-right"></i></button>
+                <button class="nav-btn next-btn" type="button" aria-label="Siguiente"><i class="fas fa-chevron-right"></i></button>
+            </div>
+
+            <h3 class="subsection cert-group" data-i18n="cert-g-events">Eventos y participaciones</h3>
+            <div class="certificados-wrapper">
+                <button class="nav-btn prev-btn" type="button" aria-label="Anterior"><i class="fas fa-chevron-left"></i></button>
+                <div class="certificados-container">
+                    <button class="cert-card" type="button"><img src="certificados/riojafutura.png" alt="Certificado Rioja Futura 2026" loading="lazy"><span>Rioja Futura 2026</span></button>
+                    <button class="cert-card" type="button"><img src="certificados/jornadas-noa.png" alt="Certificado de las Jornadas del NOA" loading="lazy"><span>Jornadas del NOA</span></button>
+                    <button class="cert-card" type="button"><img src="certificados/ingelearn.png" alt="Certificado de Ingelearn" loading="lazy"><span>Ingelearn</span></button>
+                    <button class="cert-card" type="button"><img src="certificados/cisco-learnathon.png" alt="Insignia Cisco Networking Academy Learn-A-Thon 2026, participante" loading="lazy" onerror="this.closest('.cert-card').style.display='none'"><span>Cisco Learn-A-Thon 2026</span></button>
+                </div>
+                <button class="nav-btn next-btn" type="button" aria-label="Siguiente"><i class="fas fa-chevron-right"></i></button>
             </div>
         </section>
 
@@ -463,6 +504,9 @@
 
             "pk-title": "Kōkua: generative AI assistant for teachers (Capstone project)",
             "pk-desc": "Web platform that brings course planning, material generation, calendar and student tracking into one place. A RAG assistant answers from each teacher’s own PDFs. It grew out of a needs survey in schools in Chilecito and Mendoza and is designed to run on free-tier services.",
+            "pk-badge": "Published · CACIC 2026",
+            "pk-cite": "Triador, D. A. and Robador Papich, S. (2026). Kokua: plataforma basada en Inteligencia Artificial Generativa para la producción automatizada de contenidos educativos y asistencia en flujos de trabajo pedagógicos [in Spanish]. Proceedings of the XXXII Argentine Congress of Computer Science (CACIC), pp. 1522-1525. ISBN 978-987-8992-81-5.",
+            "link-paper": "Read the paper (open access)",
             "pf-title": "Bank fraud detection with ML and Power BI",
             "pf-desc": "Random Forest model that treats the classification threshold as a business decision: with the corrected optimal threshold (0.21), total cost drops 18.8% compared with the default threshold. It documents and fixes a data leakage case, explains alerts with SHAP and adds a Power BI dashboard.",
             "pb-title": "Boca Juniors player performance, 2014–2025",
@@ -490,6 +534,12 @@
             "pm-desc": "Backend for managing a medical center, built with Spring Boot.",
 
             "title-certs": "Certificates",
+            "cert-g-data": "Data and BI",
+            "cert-g-ai": "AI and agile development",
+            "cert-g-sec": "Cloud, networking, security and blockchain",
+            "cert-g-mgmt": "Management and teaching",
+            "cert-g-lang": "Languages",
+            "cert-g-events": "Events and participations",
             "title-contact": "Contact",
             "contact-text": "I am available for remote work. You can reach me through any of these channels."
         };
@@ -526,20 +576,36 @@
         darkBtn.addEventListener('click', () => applyTheme(!document.body.classList.contains('dark-mode')));
         try { if (localStorage.getItem('theme') === 'dark') applyTheme(true); } catch (e) {}
 
-        /* ---------- 4. Carrusel de certificados ---------- */
-        const certContainer = document.getElementById('certContainer');
-        function scrollCerts(dir) {
-            const card = certContainer.querySelector('.cert-card');
-            certContainer.scrollBy({ left: dir * (card.offsetWidth + 20) * 2, behavior: 'smooth' });
+        /* ---------- 4. Carruseles de certificados (uno por grupo) ---------- */
+        const certWrappers = document.querySelectorAll('.certificados-wrapper');
+        certWrappers.forEach(wrapper => {
+            const container = wrapper.querySelector('.certificados-container');
+            const prev = wrapper.querySelector('.prev-btn');
+            const next = wrapper.querySelector('.next-btn');
+            function scrollCerts(dir) {
+                const card = container.querySelector('.cert-card');
+                if (!card) return;
+                container.scrollBy({ left: dir * (card.offsetWidth + 20) * 2, behavior: 'smooth' });
+            }
+            prev.addEventListener('click', () => scrollCerts(-1));
+            next.addEventListener('click', () => scrollCerts(1));
+        });
+        // Si un grupo entra completo en pantalla, las flechas no hacen falta
+        function toggleCertArrows() {
+            certWrappers.forEach(wrapper => {
+                const container = wrapper.querySelector('.certificados-container');
+                const needed = container.scrollWidth > container.clientWidth + 1;
+                wrapper.querySelectorAll('.nav-btn').forEach(b => { b.style.visibility = needed ? '' : 'hidden'; });
+            });
         }
-        document.getElementById('certPrev').addEventListener('click', () => scrollCerts(-1));
-        document.getElementById('certNext').addEventListener('click', () => scrollCerts(1));
+        window.addEventListener('load', toggleCertArrows);
+        window.addEventListener('resize', toggleCertArrows);
 
         /* ---------- 5. Modal de certificados ---------- */
         const modal = document.getElementById('certModal');
         const modalImg = document.getElementById('imgFull');
         function closeModal() { modal.classList.remove('open'); modalImg.src = ''; }
-        certContainer.querySelectorAll('.cert-card').forEach(card => {
+        document.querySelectorAll('.cert-card').forEach(card => {
             card.addEventListener('click', () => {
                 const img = card.querySelector('img');
                 modalImg.src = img.src;
